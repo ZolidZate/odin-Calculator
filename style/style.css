@@ -62,6 +62,10 @@ h1 {
     background-color: #DAA520;
 }
 
+#misc1 {
+    background-color: black;
+}
+
 .buttons button {
     aspect-ratio: .5 / .5;
     flex: 1 0 25%;
@@ -71,6 +75,7 @@ h1 {
     border-radius: 50%;
     color: white;
     border: none;
+    transform: scale(.75);
 }
 
 .buttons button:hover {
